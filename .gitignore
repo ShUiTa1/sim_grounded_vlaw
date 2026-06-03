@@ -1,0 +1,25 @@
+# Python cache / package artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Logs / local runtime artifacts
+*.log
+logs/
+outputs/
+runs/
+checkpoints/
+
+# Local cache / temp
+.cache/
+*.tmp
+*.usd~
+
+# OS / editor
+.DS_Store
+Thumbs.db
